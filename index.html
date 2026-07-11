@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Blue Quarry Labs builds thoughtful, focused browser tools.">
+    <title>Blue Quarry Labs — Focused browser tools</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Blue Quarry Labs home"><span class="mark" aria-hidden="true"></span>Blue Quarry Labs</a>
+      <nav aria-label="Primary navigation"><a href="#products">Products</a><a href="#about">About</a><a href="support.html">Support</a></nav>
+    </header>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Focused browser tools</p>
+        <h1>Small tools for clearer online work.</h1>
+        <p class="intro">Blue Quarry Labs makes practical browser extensions that remove friction and help people focus on the task in front of them.</p>
+        <a class="button" href="#products">Explore products</a>
+      </section>
+      <section id="products" class="section">
+        <p class="eyebrow">Products</p>
+        <h2>Built for one useful job at a time.</h2>
+        <article class="product-card">
+          <div>
+            <p class="product-type">Chrome extension</p>
+            <h3>Apartments Listing Hider</h3>
+            <p>Hide Apartments.com rentals you are not interested in, including matching map markers, and restore them whenever you need.</p>
+          </div>
+          <p class="price"><strong>Free</strong><span>25 saved listings</span></p>
+          <p class="price"><strong>Pro Lifetime — $4.99</strong><span>Unlimited saved listings. One-time purchase.</span></p>
+        </article>
+      </section>
+      <section id="about" class="section split">
+        <div>
+          <p class="eyebrow">Our approach</p>
+          <h2>Useful, private, and deliberately uncomplicated.</h2>
+        </div>
+        <p>Our tools are designed around a narrow, clear purpose. We avoid advertising, do not sell browsing data, and explain paid features plainly.</p>
+      </section>
+    </main>
+    <footer>
+      <span>© <span id="year"></span> Blue Quarry Labs</span>
+      <nav aria-label="Legal navigation"><a href="privacy.html">Privacy</a><a href="terms.html">Terms of sale</a><a href="support.html">Support</a></nav>
+    </footer>
+    <script>document.querySelector("#year").textContent = new Date().getFullYear();</script>
+  </body>
+</html>
