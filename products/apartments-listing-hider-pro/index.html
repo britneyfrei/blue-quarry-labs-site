@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Apartments Listing Hider is a Chrome extension that hides unwanted Apartments.com listings and matching map markers.">
+  <title>Apartments Listing Hider — Blue Quarry Labs</title>
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="icon" type="image/png" href="../../assets/images/blue-quarry-labs-icon.png">
+</head>
+
+<body>
+  <header class="site-header"><a class="brand" href="../../index.html" aria-label="Blue Quarry Labs home"><img class="brand-logo" src="../../assets/images/blue-quarry-labs-icon.png" alt="">Blue Quarry Labs</a>
+    <nav aria-label="Product navigation"><a href="#overview">Overview</a><a href="#demo">Demo</a><a href="#pricing">Pricing</a><a href="../../support.html">Support</a></nav>
+  </header>
+  <main>
+    <section class="hero product-hero">
+      <p class="eyebrow">Chrome extension for Apartments.com</p>
+      <h1>Spend less time seeing rentals you have already ruled out.</h1>
+      <p class="intro">Apartments Listing Hider lets you hide Apartments.com listings you are not interested in, removes their matching map markers, and keeps a private list you can restore whenever you need it.</p>
+      <div class="hero-actions"><a class="button" href="#demo">Watch the demo</a><a class="text-link" href="#pricing">See pricing</a></div>
+    </section>
+
+    <section id="overview" class="section">
+      <p class="eyebrow">The product</p>
+      <h2>A focused tool for a cleaner rental search.</h2>
+      <article class="product-card product-detail-card">
+        <div>
+          <p class="product-type">Apartments Listing Hider</p>
+          <h3>Keep browsing without the same listings taking up space again.</h3>
+          <p>Review a rental once, hide it when it is not a fit, and keep moving. Your hidden-list choices are saved locally in your Chrome profile.</p>
+        </div>
+        <ul class="feature-list" aria-label="Apartments Listing Hider features">
+          <li>Hide unwanted Apartments.com rental listings</li>
+          <li>Hide the matching map markers at the same time</li>
+          <li>Restore one listing or your entire hidden list</li>
+          <li>Keep listing data private on your device</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section how-it-works">
+      <p class="eyebrow">How it works</p>
+      <h2>Three simple steps.</h2>
+      <ol class="steps">
+        <li><span>01</span><div><h3>Find a listing</h3><p>Browse Apartments.com as you normally would.</p></div></li>
+        <li><span>02</span><div><h3>Hide what is not a fit</h3><p>Use the extension to remove a listing and its map marker from view.</p></div></li>
+        <li><span>03</span><div><h3>Restore it later, if needed</h3><p>Open the extension popup to bring back one listing or every saved listing.</p></div></li>
+      </ol>
+    </section>
+
+    <section id="demo" class="section demo-section">
+      <p class="eyebrow">Product demo</p>
+      <h2>See Apartments Listing Hider in action.</h2>
+      <p class="section-intro">This short walkthrough shows how the extension hides a rental listing and its matching map marker, restores a saved listing, and upgrades to Pro for unlimited saved listings.</p>
+      <div class="video-frame">
+        <video controls preload="metadata" playsinline aria-label="Apartments Listing Hider Pro demonstration">
+          <source src="../../assets/videos/apartments-listing-hider-pro-demo.mp4" type="video/mp4">
+          Your browser does not support embedded video. <a href="../../assets/videos/apartments-listing-hider-pro-demo.mp4">Download the product demo</a>.
+        </video>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <p class="eyebrow">Straightforward pricing</p>
+      <h2>Start free. Upgrade once when you need unlimited saved listings.</h2>
+      <div class="pricing-grid">
+        <article class="plan-card">
+          <p class="product-type">Free</p>
+          <h3>$0</h3>
+          <p class="plan-description">Everything you need to try the extension while keeping a focused list.</p>
+          <ul class="plan-features">
+            <li>Hide Apartments.com listings</li>
+            <li>Hide matching map markers</li>
+            <li>Restore individual or all listings</li>
+            <li>Up to 25 saved hidden listings at a time</li>
+          </ul>
+        </article>
+        <article class="plan-card featured-plan">
+          <p class="product-type">Pro Lifetime</p>
+          <h3>$4.99 <span>one-time payment</span></h3>
+          <p class="plan-description">A lifetime license for renters who want an unlimited saved list. No subscription and no recurring charge.</p>
+          <ul class="plan-features">
+            <li>Everything in Free</li>
+            <li>Unlimited saved hidden listings</li>
+            <li>Up to three personal Chrome-profile or device activations</li>
+          </ul>
+          <p class="plan-note">14-day refund requests are supported. See <a href="../../terms.html">terms of sale</a> for details.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer><span>&copy; <span id="year"></span> Blue Quarry Labs</span>
+    <nav aria-label="Legal navigation"><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms of sale</a><a href="../../support.html">Support</a></nav>
+  </footer>
+  <script>
+    document.querySelector("#year").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
