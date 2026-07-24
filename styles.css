@@ -26,6 +26,7 @@ h3 { margin-bottom: 10px; font-size: 1.45rem; letter-spacing: -.03em; }
 .future-card { padding: 34px; border: 1px dashed #aabdc9; border-radius: 12px; background: var(--paper); }
 .future-card p:not(.product-type) { color: var(--muted); line-height: 1.55; }
 .product-card p:not(.product-type), .steps p, .plan-description, .plan-note { color: var(--muted); line-height: 1.55; }
+.product-summary { align-self: center; margin: 0; color: var(--muted); line-height: 1.6; }
 .feature-list, .plan-features { margin: 0; padding: 0; list-style: none; }
 .feature-list li, .plan-features li { position: relative; margin: 0 0 13px; padding-left: 27px; color: var(--ink); line-height: 1.45; }
 .feature-list li::before, .plan-features li::before { position: absolute; left: 0; color: var(--blue); content: "✓"; font-weight: 800; }
